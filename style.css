@@ -1,0 +1,28 @@
+@media (prefers-color-scheme: light) {
+  body {
+    margin: 5vh 20%;
+    text-align: center;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #000000;
+    color: #ffffff;
+    margin: 5vh 20%;
+    text-align: center;
+  }
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  gap: 2em;
+}
+
+p {
+  text-align: left !important;
+  line-height: 1.4;
+  padding: 1em;
+}
