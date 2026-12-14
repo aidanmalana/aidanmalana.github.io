@@ -1,7 +1,14 @@
-@media (prefers-color-scheme: light) {
+@media (max-width: 50rem) {
+  body {
+    margin: 5vh 5%;
+    font-size: clamp(1rem, 3vw, 2.5rem);
+    text-align: center;
+  }
+}
+
+@media (min-width: 50rem) {
   body {
     margin: 5vh 20%;
-    text-align: center;
   }
 }
 
@@ -9,7 +16,6 @@
   body {
     background-color: #000000;
     color: #ffffff;
-    margin: 5vh 20%;
     text-align: center;
   }
 }
